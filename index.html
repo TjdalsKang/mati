@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0D0D26">
+<title>MaTi — 마케터의 티어가 스펙이 되는 곳</title>
+<meta name="claude:search" content="MaTi 프리랜서 마케터 매칭 플랫폼의 모바일 데모 사이트. 로고 로딩 애니메이션 후 마케터 탐색, 프로필, 의뢰 요청, 5단계 티어, 팀 수임, 라임 포인트 지갑 화면을 눌러 볼 수 있다. 잉크 네이비와 라임 컬러의 둥근 앱 UI. 클릭형 프로토타입.">
+<meta name="description" content="MaTi(Marketing Tier) 데모. 프리랜서 마케터 매칭 플랫폼.">
+<meta property="og:title" content="MaTi — Marketing Tier">
+<meta property="og:description" content="마케팅, 필요한 만큼만 맡기세요. 활동이 곧 스펙이 되는 마케터 플랫폼 데모.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- 로딩 화면 -->
+<div id="splash" aria-label="MaTi 로딩 중" role="img">
+  <div class="splash-stage">
+    <svg class="sp-symbol" viewBox="0 0 120 120" aria-hidden="true">
+      <rect class="sp-tile" width="120" height="120" rx="32"/>
+      <path class="sp-m" pathLength="1" d="M33 95V59L58 83L87 49V95"/>
+      <circle class="sp-ring" cx="87" cy="27" r="7.5" pathLength="1"/>
+      <circle class="sp-fill" cx="87" cy="27" r="9"/>
+    </svg>
+    <svg class="sp-word" viewBox="0 -30 283 130" aria-hidden="true">
+      <g class="sp-word-g">
+        <path pathLength="1" style="--d:0" d="M11 89V25L47 63L87 11V89"/>
+        <circle pathLength="1" style="--d:1" cx="138" cy="65" r="24"/>
+        <path pathLength="1" style="--d:1.4" d="M162 41V89"/>
+        <path pathLength="1" style="--d:2" d="M179 11H239M209 11V89"/>
+        <path pathLength="1" style="--d:2.6" d="M269.5 41V89"/>
+      </g>
+      <circle class="sp-idot" cx="269.5" cy="10.5" r="13.5"/>
+    </svg>
+    <p class="sp-tag">MARKETING TIER</p>
+  </div>
+  <button class="sp-skip" type="button">건너뛰기</button>
+</div>
+
+<div class="app" id="app">
+  <header class="topbar" id="topbar"></header>
+  <main id="view" tabindex="-1"></main>
+  <nav class="tabbar" id="tabbar" aria-label="주요 메뉴"></nav>
+</div>
+
+<div class="sheet-wrap" id="sheet" aria-hidden="true">
+  <div class="sheet-dim" data-close></div>
+  <section class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title"></section>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
